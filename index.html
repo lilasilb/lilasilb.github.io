@@ -3,241 +3,142 @@
 
 <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="Lila Silberman" />
-    <meta name="description" content="Portfolio - Home" />
-    <title>Lila S. Home</title>
+    <meta name="description" content="Lila Silberman studies computer science and art at the University of Oregon and builds interfaces, web apps and game systems." />
+    <title>Lila Silberman</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
 </head>
 
 <body>
-    <nav id="desktop-nav">
-        <div class="logo">Lila Silberman</div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+        <nav aria-label="Main">
+            <a class="logo" href="#profile">Lila Silberman</a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-        </div>
-    </nav>
-    <nav id="hamburger-nav">
-        <div class="logo">Lila Silberman</div>
-        <div class="hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <div class="menu-links">
-                <li><a href="#about" onclick="toggleMenu()">About</a></li>
-                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-            </div>
-    </nav>
-    <section id="profile">
-        <div class="section__pic-container">
-            <img src="./assets/profile-1.png" alt="Lila Silberman" class="profile_pic" />
-        </div>
-        <div class="section__text">
-            <p class="section__text__p1">Hello, I'm</p>
-            <h1 class="title">Lila Silberman</h1>
-            <p class="section__text__p2">Computer Science Student</p>
-            <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('./assets/resume')">Download CV
-                </button>
-                <button class="btn btn-color-1" onclick="location.href='.#contact'">Contact
-                </button>
-            </div>
-            <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="LinkedIn Profile" class="icon"
-                    onclick="location.href='https://www.linkedin.com/in/lila-silberman-3b914a345'">
-                <img src="./assets/github.png" alt="GitHub Profile" class="icon"
-                    onclick="location.href='https://github.com/lilasilb'">
-
-            </div>
-        </div>
-    </section>
-    <section id="about">
-        <p class="section__text__p1">Get to Know More</p>
-        <h1 class="title">About Me</h1>
-        <div class="section-container">
-            <div class="section__pic-container">
-                <img src="./assets/profile-2.png" alt="Profile Picture" class="about_pic" />
-            </div>
-            <div class="about-details-container">
-                <div class="about-containers">
-                    <div id="experience-container" class="details-container">
-                        <img src="./assets/experience.png" alt="experience-icon" class="icon">
-                        <h3>Experience</h3>
-                        <p>2+ years <br>Frontend Development</p>
-                    </div>
-                    <div class="details-container">
-                        <img src="./assets/education.png" alt="education-icon" class="icon">
-                        <h3>Education</h3>
-                        <p>University of Oregon<br>
-                            Bachelors of Science in Computer Science<br>
-                            Minor in Art and Technology</p>
-                    </div>
-                </div>
-                <div class="text-container">
-                    <p>I'm a second-year CS student at the University of Oregon.
-                        I've completed coursework in Computer Organization, Intermediate Data Structures and Algorithms,
-                        Discrete Mathematics, as well as Software Engineering. <br> <br>
-                        I'm also an artist! I've taken courses in Drawing, Time-based Media,
-                        and havve been practicing fiber arts for 2+ years.</p>
-                </div>
-            </div>
-        </div>
-        <img src="./assets/arrow.png" alt="arrow icon" class="icon arrow" onclick="location.href='#experience'">
-    </section>
-    <section id="experience">
-        <p class="section__text__p1">Explore My</p>
-        <h1 class="title">Experience</h1>
-        <div class="experience-details-container">
-            <div class="about-containers">
-                <div class="details-containers">
-                    <h2 class="experience-sub-title">Web Development</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>HTML</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>CSS</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>JavaScript</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>AJAX</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-                <div class="details-containers">
-                    <h2 class="experience-sub-title">Backend Development</h2>
-                    <div class="article-container">
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>Python</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>C</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>GitHub</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                        <article>
-                            <img src="./assets/checkmark.png" alt="experience icon" class="icon" />
-                            <div>
-                                <h3>Docker</h3>
-                                <p>Experienced</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-            <img src="./assets/arrow.png" alt="arrow icon" class="icon arrow" onclick="location.href='#projects'">
-    </section>
-    <section id="projects">
-        <p class="section__text__p1">Browse My Recent</p>
-        <h1 class="title">Projects</h1>
-        <div class="experience-details-container">
-            <div class="about-containers">
-                <div class="details-container color-container">
-                    <div class="article-container">
-                        <img src="./assets/project1.png" alt="project 1" class="project-img" />
-                         <!-- <p>A web application where you can input your kitchen inventory as well as your 
-                            favorite recipes. The app will show you which recipes you're able to make with the ingredients you have,
-                            and will show you which ingredients you are missing. 
-                         </p> -->
-                    </div>
-                    <h2 class="experience-sub-title project-title">Meal Planner</h2>
-                    <div class="btn-container">
-                        <button class="btn btn-color-2 project btn" onclick="location.href='https://github.com/'">
-                            GitHub
-                        </button>
-                        <!-- <button class="btn btn-color-2 project btn" onclick="location.href='https://github.com/'">
-                        Live Demo
-                    </button> -->
-
-                    </div>
-                </div>
-                <div class="details-container color-container">
-                    <div class="article-container">
-                        <img src="./assets/project1.png" alt="project 1" class="project-img" />
-                    </div>
-                    <h2 class="experience-sub-title project-title">Project Two</h2>
-                    <div class="btn-container">
-                        <button class="btn btn-color-2 project btn" onclick="location.href='https://github.com/'">
-                            GitHub
-                        </button>
-                        <!-- <button class="btn btn-color-2 project btn" onclick="location.href='https://github.com/'">
-                        Live Demo
-                    </button> -->
-                    </div>
-                </div>
-            </div>
-        </div>
-        <img src="./assets/arrow.png" alt="arrow icon" class="icon arrow" onclick="location.href='#contact'">
-    </section>
-    <section id="contact">
-        <p class="section__text__p1">Get in Touch</p>
-        <h1 class="title">Contact Me</h1>
-        <div class="contact-container">
-            <div class="contact-info-upper-container">
-                <div class="contact-info-container">
-                    <img src="./assets/email.png" alt="email icon" class="icon contact-icon email-icon" />
-                    <p><a href="mailto:silbermanlila@gmail.com">silbermanlila@gmail.com</a></p>
-                </div>
-                <div class="contact-info-container">
-                    <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
-                    <p><a href="https://www.linkedin.com">LinkedIn</a></p>
-                </div>
-            </div>
-    </section>
-    <footer>
-        <nav>
-            <div class="nav-links-container">
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
         </nav>
-        <p>Copyright &#169; 2025 Lila Silberman. All Rights Reserved.</p>
+    </header>
+
+    <main id="main">
+        <section id="profile">
+            <img src="./assets/profile-1.jpg" alt="Lila Silberman" class="profile-pic" width="900" height="900" />
+            <div class="profile-text">
+                <h1>Lila Silberman</h1>
+                <p class="subtitle">Computer Science and Art Student at the University of Oregon</p>
+                <p>I build interfaces, web apps and game systems. I graduate in June 2027 and I'm looking for a
+                    full-time job where I can use both of my degrees.</p>
+                <div class="btn-container">
+                    <a class="btn btn-main" href="#projects">See Projects</a>
+                    <a class="btn" href="./assets/Lila_Silberman_Resume.pdf" download>Download Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article class="project">
+                <h3>Library Purchase Request App</h3>
+                <p class="meta">University of Oregon Libraries. Django, Python, Docker</p>
+                <p>Library staff used to submit and track purchase requests through a manual SharePoint process. I
+                    worked with them to understand what they needed, then built a web app to replace it.</p>
+                <ul>
+                    <li>Designed the data model, the request workflow and separate views for requestors, supervisors
+                        and admins.</li>
+                    <li>Customized the admin pages so staff can process requests without a developer's help.</li>
+                    <li>Moved over 1,000 past requests into the new system.</li>
+                    <li>Wrote unit tests for the models, views and import script.</li>
+                </ul>
+                <a class="btn" href="https://github.com/uoregon-libraries/purchase-request-form">View Code<span class="visually-hidden"> for the library purchase request app</span></a>
+            </article>
+
+            <article class="project">
+                <h3>Cat Detective</h3>
+                <p class="meta">Team of Four. Unity, C#</p>
+                <p>A 3D mystery puzzle game with three levels and branching dialogue, which we demoed to a class of
+                    about 20 students.</p>
+                <ul>
+                    <li>I designed and programmed the quest and journal system, which tracks the player's clues and
+                        quests.</li>
+                    <li>I worked with the team in sprints and used Git to combine our work.</li>
+                </ul>
+                <a class="btn" href="https://github.com/ma-adams/CatDetective">View Code<span class="visually-hidden"> for Cat Detective</span></a>
+            </article>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <ul class="jobs">
+                <li>
+                    <p class="dates">Oct 2025 to Aug 2026</p>
+                    <div>
+                        <h3>Software Developer Intern</h3>
+                        <p class="meta">University of Oregon Libraries</p>
+                        <p>Shipped nearly 30 features with a senior developer, through code reviews, GitHub issues and
+                            weekly check-ins.</p>
+                    </div>
+                </li>
+                <li>
+                    <p class="dates">Feb 2024 to Sep 2025</p>
+                    <div>
+                        <h3>Food Service Worker</h3>
+                        <p class="meta">University of Oregon Dining Services</p>
+                        <p>Followed health and safety protocols while serving meals in a busy campus dining hall. Worked with
+                            kitchen teams and handled setup, restocking and cleanup.</p>
+                    </div>
+                </li>
+                <li>
+                    <p class="dates">Nov 2022 to May 2023</p>
+                    <div>
+                        <h3>Project Management Intern</h3>
+                        <p class="meta">San Francisco Public Utilities Commission</p>
+                        <p>Tracked progress, schedules and budgets for several city construction projects.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <img src="./assets/profile-2.jpg" alt="Lila smiling and looking to the side" class="about-pic" width="900" height="1125" loading="lazy" />
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>I'm finishing two degrees at the University of Oregon: a BS in Computer Science and a BS in Art. My
+                    studio work covers painting, drawing, ceramics, fibers and digital arts.</p>
+                <dl>
+                    <dt>Education</dt>
+                    <dd>University of Oregon, expected June 2027. GPA 3.92, Dean's List 8 of 9 terms.</dd>
+                    <dt>Languages</dt>
+                    <dd>Python, C, C++, C#, HTML/CSS, JavaScript, PHP</dd>
+                    <dt>Tools</dt>
+                    <dd>Django, Laravel, Unity, Docker, Git, Fusion 360</dd>
+                    <dt>Computer Science Courses</dt>
+                    <dd>Game Programming, Software Methodologies, Data Structures and Algorithms, Operating Systems</dd>
+                    <dt>Art Courses</dt>
+                    <dd>Advanced Drawing, Intro to Painting, Time-Based Digital Arts, Sculpture I, Intro to Fibers,
+                        Industrial Ceramics</dd>
+                </dl>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <ul class="contact-links">
+                <li><a href="mailto:silbermanlila@gmail.com"><img src="./assets/email.png" alt="" class="icon" />silbermanlila@gmail.com</a></li>
+                <li><a href="https://www.linkedin.com/in/lila-silberman"><img src="./assets/linkedin.png" alt="" class="icon" />LinkedIn</a></li>
+                <li><a href="https://github.com/lilasilb"><img src="./assets/github.png" alt="" class="icon" />GitHub</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&#169; 2026 Lila Silberman</p>
     </footer>
     <script src="script.js"></script>
 </body>
