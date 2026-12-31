@@ -5,6 +5,18 @@
     .project + .project {
         margin-top: 2rem;
     }
+    .feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .code-sample, .credit {
+        grid-row: auto;
+        justify-self: start;
+        margin-top: 0;
+        max-width: 100%;
+    }
+    .shots {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
     #profile, #about {
         gap: 2.5rem;
     }

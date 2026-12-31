@@ -260,6 +260,96 @@ h1 {
     margin-top: 0.4rem;
 }
 
+/* FLIXIQ */
+
+.feature {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 1rem 2rem;
+    align-items: center;
+    padding: 1.5rem 2rem;
+}
+
+.feature-text ul {
+    margin-bottom: 0;
+}
+
+.feature img {
+    border-radius: 0.75rem;
+}
+
+.feature a:hover img {
+    outline: 3px solid var(--sage);
+}
+
+.shots {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    list-style: none;
+}
+
+.project .shots {
+    margin: 0;
+}
+
+.project .shots li {
+    margin: 0;
+}
+
+.shots a {
+    display: block;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.shots img {
+    margin-bottom: 0.4rem;
+}
+
+.code-sample {
+    grid-column: 1 / -1;
+    grid-row: 3;
+}
+
+.code-sample summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.code-sample summary::-webkit-details-marker {
+    display: none;
+}
+
+.code-sample summary:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.code-sample p {
+    margin: 1rem 0;
+}
+
+pre {
+    overflow-x: auto;
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    background: var(--navy);
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* Sits to the right of the code sample button */
+.credit {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: end;
+    align-self: start;
+    margin-top: 0.9rem;
+    font-size: 0.85rem;
+}
+
 /* EXPERIENCE */
 
 #experience {
