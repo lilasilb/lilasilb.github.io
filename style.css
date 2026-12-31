@@ -350,6 +350,61 @@ pre {
     font-size: 0.85rem;
 }
 
+/* SCREENSHOT VIEWER */
+
+.viewer {
+    width: fit-content;
+    max-width: 94vw;
+    max-height: none;
+    margin: auto;
+    border: none;
+    background: none;
+    color: white;
+}
+
+.viewer::backdrop {
+    background: rgb(0 20 39 / 92%);
+}
+
+.viewer-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 0;
+}
+
+.viewer-image {
+    width: auto;
+    max-height: calc(100vh - 11rem);
+    border-radius: 0.75rem;
+}
+
+.viewer button {
+    min-height: 2.75rem;
+    padding: 0 1.25rem;
+    border: 0.1rem solid white;
+    border-radius: 2rem;
+    background: var(--navy);
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.viewer button:hover {
+    background: white;
+    color: var(--navy);
+}
+
+.viewer button:focus-visible {
+    outline-color: white;
+}
+
+body:has(.viewer[open]) {
+    overflow: hidden;
+}
+
 /* EXPERIENCE */
 
 #experience {

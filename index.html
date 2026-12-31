@@ -7,8 +7,8 @@
     <meta name="author" content="Lila Silberman" />
     <meta name="description" content="Lila Silberman studies computer science and art at the University of Oregon and builds interfaces, web apps and game systems." />
     <title>Lila Silberman</title>
-    <link rel="stylesheet" href="style.css?v=2" />
-    <link rel="stylesheet" href="mediaqueries.css?v=2" />
+    <link rel="stylesheet" href="style.css?v=3" />
+    <link rel="stylesheet" href="mediaqueries.css?v=3" />
 </head>
 
 <body>
@@ -188,7 +188,18 @@
     <footer>
         <p>&#169; 2026 Lila Silberman</p>
     </footer>
-    <script src="script.js?v=2"></script>
+    <dialog class="viewer" aria-label="FlixIQ screenshots">
+        <div class="viewer-bar">
+            <p class="viewer-caption" aria-live="polite"></p>
+            <button class="viewer-close" type="button">Close</button>
+        </div>
+        <img class="viewer-image" src="./assets/flixiq-home.jpg" alt="" />
+        <div class="viewer-bar">
+            <button class="viewer-prev" type="button">Previous</button>
+            <button class="viewer-next" type="button">Next</button>
+        </div>
+    </dialog>
+    <script src="script.js?v=3"></script>
 </body>
 
 </html>
