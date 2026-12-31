@@ -13,6 +13,8 @@
     --sage: #708d81;
     --sage-dark: #435a50;
     --sage-pale: #e9eeeb;
+    --header-height: 4.5rem;
+    --footer-height: 5.5rem;
 }
 
 * {
@@ -23,7 +25,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: var(--header-height);
 }
 
 body {
@@ -41,7 +43,7 @@ h1, h2, h3 {
 
 h2 {
     font-size: 2.5rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
 }
 
 h3 {
@@ -106,8 +108,9 @@ nav {
     justify-content: space-between;
     align-items: center;
     max-width: 72rem;
+    min-height: var(--header-height);
     margin: 0 auto;
-    padding: 1rem 2rem;
+    padding: 0.75rem 2rem;
 }
 
 nav a {
@@ -141,9 +144,15 @@ header a:focus-visible, header button:focus-visible, #profile a:focus-visible {
 
 /* SECTIONS */
 
-/* Backgrounds reach the screen edges while the content stays 68rem wide */
+/* Each section fills the screen below the header, and grows if its content is taller.
+   Backgrounds reach the screen edges while the content stays 68rem wide. */
 section {
-    padding: 4rem max(2rem, calc((100% - 68rem) / 2));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    min-height: calc(100vh - var(--header-height));
+    min-height: calc(100svh - var(--header-height));
+    padding: 2.5rem max(2rem, calc((100% - 68rem) / 2));
 }
 
 /* PROFILE */
@@ -151,7 +160,6 @@ section {
 #profile {
     background: var(--navy);
     color: white;
-    display: grid;
     grid-template-columns: 2fr 3fr;
     gap: 4rem;
     align-items: center;
@@ -221,18 +229,31 @@ h1 {
 
 /* PROJECTS */
 
+#projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
+}
+
 .project {
-    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
     border: 0.1rem solid var(--line);
     border-radius: 2rem;
 }
 
-.project + .project {
-    margin-top: 2rem;
-}
-
 .project ul {
     margin: 1rem 0 1.75rem 1.25rem;
+}
+
+/* Lines up the buttons at the bottom of both cards */
+.project .btn {
+    margin-top: auto;
 }
 
 .project li + li {
@@ -264,10 +285,9 @@ h1 {
 /* ABOUT */
 
 #about {
-    display: grid;
     grid-template-columns: 2fr 3fr;
     gap: 4rem;
-    align-items: start;
+    align-items: center;
 }
 
 .about-text h2 {
@@ -282,7 +302,10 @@ dt {
 
 /* CONTACT */
 
+/* Contact and the footer fill the last screen together */
 #contact {
+    min-height: calc(100vh - var(--header-height) - var(--footer-height));
+    min-height: calc(100svh - var(--header-height) - var(--footer-height));
     background: var(--sage);
 }
 
@@ -310,6 +333,8 @@ dt {
 footer {
     background: var(--navy);
     color: white;
-    padding: 2rem;
-    text-align: center;
+    display: grid;
+    place-items: center;
+    min-height: var(--footer-height);
+    padding: 1rem;
 }

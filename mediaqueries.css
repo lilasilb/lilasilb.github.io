@@ -1,4 +1,10 @@
 @media screen and (max-width: 900px) {
+    #projects {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .project + .project {
+        margin-top: 2rem;
+    }
     #profile, #about {
         gap: 2.5rem;
     }
